@@ -1,1 +1,2 @@
 This is practical no 2
+Devops practical no 2
